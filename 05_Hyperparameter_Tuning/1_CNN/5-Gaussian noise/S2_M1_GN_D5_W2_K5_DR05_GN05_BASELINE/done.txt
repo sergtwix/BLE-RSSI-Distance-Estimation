@@ -1,0 +1,27 @@
+VARIANT B Stage 2 M1_CNN Gaussian-noise tuning after D5 + W2 + K5 + selected dropout completed successfully.
+Timestamp: 2026-09-27T01:55:48.141417
+Protocol: VARIANT_B_STAGE2_M1_GAUSSIAN_D5_W2_K5_V1
+Output tag: S2_M1_GN_D5_W2_K5_DR05_GN05_BASELINE
+Dataset: OVERALL
+Selected depth source: D5
+Fixed depth: 5
+Selected width source: W2
+Fixed filters: [64, 64, 64, 64, 64]
+Selected kernel source: K5
+Fixed kernel size: 5
+Selected dropout source: DR05
+Fixed head dropout: 0.5
+Gaussian configs: ['GN05_BASELINE']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Dynamic balance q: 4575
+Rows per pair/class: 9150
+Model files: not saved.
+Confusion matrices: validation only; saved for every run.
+Primary-metric Gaussian-noise leader: GN05_BASELINE
+Leader Gaussian noise: 0.05
+Leader filters: 64|64|64|64|64
+Mean validation Soft MAE: 0.977861024 m
+Soft MAE SD across folds: 0.053752933 m
+Mean within-fold seed SD: 0.018211022 m

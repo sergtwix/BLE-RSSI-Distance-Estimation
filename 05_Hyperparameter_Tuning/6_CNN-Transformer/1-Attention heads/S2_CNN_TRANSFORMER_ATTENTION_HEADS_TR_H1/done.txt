@@ -1,0 +1,12 @@
+COMPLETED
+ENVIRONMENT=GOOGLE_COLAB
+SELECTED_MODEL=CNN_TRANSFORMER
+TUNING_PARAMETER=ATTENTION_HEADS
+CONFIG_IDS_TO_RUN=['TR_H1']
+RUNS=9
+AUTOMATIC_RESUME=True
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+RANKING BY VALIDATION SOFT MAE:
+ rank config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1     TR_H1               1   0.907996        0.07415           0.015588         0.993436        0.860458      0.94505  0.574995  0.685767  0.737371         1.005915    5.888889        12.888889  102849

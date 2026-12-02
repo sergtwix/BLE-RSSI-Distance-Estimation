@@ -1,0 +1,30 @@
+VARIANT B Stage 2 M1_CNN learning-rate tuning after D5 + W2 + K5 + DR05 + selected Gaussian noise completed successfully.
+Timestamp: 2026-09-27T07:55:28.079063
+Protocol: VARIANT_B_STAGE2_M1_LEARNING_RATE_D5_W2_K5_DR05_GNSEL_V1
+Output tag: S2_M1_LR_D5_W2_K5_DR05_GN05_BASELINE_LR100_LR150
+Dataset: OVERALL
+Selected depth source: D5
+Fixed depth: 5
+Selected width source: W2
+Fixed filters: [64, 64, 64, 64, 64]
+Selected kernel source: K5
+Fixed kernel size: 5
+Selected dropout source: DR05
+Fixed head dropout: 0.5
+Selected Gaussian source: GN05_BASELINE
+Fixed Gaussian noise: 0.05
+Previous-stage learning rate: 0.0001
+Learning-rate configs: ['LR100', 'LR150']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Dynamic balance q: 4575
+Rows per pair/class: 9150
+Model files: not saved.
+Confusion matrices: validation only; saved for every run.
+Primary-metric LR leader: LR150
+Leader initial learning rate: 0.00150000
+Leader mean final learning rate: 0.00054688
+Mean validation Soft MAE: 0.965322703 m
+Soft MAE SD across folds: 0.038146313 m
+Mean within-fold seed SD: 0.036993086 m

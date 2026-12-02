@@ -1,0 +1,26 @@
+VARIANT B Stage 2 M1_CNN distance-aware loss tuning completed successfully.
+Timestamp: 2026-09-28T00:41:30.500487
+Protocol: VARIANT_B_STAGE2_M1_DISTANCE_AWARE_D5_W2_K5_DR05_GN05_LR75_L2_0003_DU64_LS00_V1
+Output tag: S2_M1_DAL_D5_W2_K5_DR05_GN05_LR75_L2_0003_DU64_LS00_DAL00_BASELINE
+Dataset: OVERALL
+Fixed depth: 5
+Fixed filters: [64, 64, 64, 64, 64]
+Fixed kernel size: 5
+Fixed head dropout: 0.5
+Fixed Gaussian noise: 0.05
+Fixed learning rate: 0.00075
+Fixed L2 regularisation: 0.0003
+Fixed Dense units: 64
+Fixed label smoothing: 0.0
+Distance-aware configs: ['DAL00_BASELINE']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Model files: not saved.
+Loss: CCE + lambda * absolute soft-distance error; L2 regularisation added by Keras.
+Confusion matrices: validation only; saved for every run.
+Primary-metric DAL leader: DAL00_BASELINE
+Leader lambda: 0.00000000
+Mean validation Soft MAE: 0.946071300 m
+Soft MAE SD across folds: 0.040815943 m
+Mean within-fold seed SD: 0.011722691 m

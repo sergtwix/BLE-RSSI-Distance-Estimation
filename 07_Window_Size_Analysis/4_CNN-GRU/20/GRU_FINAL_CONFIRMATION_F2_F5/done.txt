@@ -1,0 +1,16 @@
+COMPLETED
+ENVIRONMENT=GOOGLE_COLAB
+SELECTED_MODEL=CNN_GRU
+EVALUATION_PHASE=FINAL_CONFIRMATION_F2_F5
+CONFIG_ID=GRU_FINAL
+RUNS=6
+AUTOMATIC_RESUME=True
+TRAIN_BATCH_SIZE=512
+PRED_BATCH_SIZE=1024
+FINAL_CONFUSION_DIR=/content/drive/MyDrive/DICERTACAO/17-CLASSES/PLAN_B/Experiments_Results/GRU_FINAL_CONFIRMATION_F2_F5/FINAL_CONFUSION_MATRICES
+FINAL_DETAILED_DIR=/content/drive/MyDrive/DICERTACAO/17-CLASSES/PLAN_B/Experiments_Results/GRU_FINAL_CONFIRMATION_F2_F5/FINAL_DETAILED_REPORTS
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+CONFIRMATION SUMMARY BY VALIDATION SOFT MAE:
+config_id configuration_value  soft_mean  soft_sd_runs  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  argmax_sd_runs  argmax_sd_folds  argmax_seed_sd_mean  acc_mean  acc_sd_runs  acc_sd_folds  acc_seed_sd_mean  a05_mean  a05_sd_runs  a05_sd_folds  a05_seed_sd_mean  a10_mean  a10_sd_runs  a10_sd_folds  a10_seed_sd_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+GRU_FINAL         FINAL_FIXED   0.890925      0.019237       0.023436           0.007106         0.907498        0.874353      0.94426        0.031418         0.036677             0.012534  0.562228     0.032607      0.040423          0.009331  0.678705      0.02043      0.025079          0.007021  0.738996     0.010424      0.012572          0.004112         0.925291    9.833333        16.833333  214929

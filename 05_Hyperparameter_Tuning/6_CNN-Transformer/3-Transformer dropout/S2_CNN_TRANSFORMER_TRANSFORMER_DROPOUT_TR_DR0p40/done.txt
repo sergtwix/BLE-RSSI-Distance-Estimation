@@ -1,0 +1,12 @@
+COMPLETED
+ENVIRONMENT=GOOGLE_COLAB
+SELECTED_MODEL=CNN_TRANSFORMER
+TUNING_PARAMETER=TRANSFORMER_DROPOUT
+CONFIG_IDS_TO_RUN=['TR_DR0p40']
+RUNS=9
+AUTOMATIC_RESUME=True
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+RANKING BY VALIDATION SOFT MAE:
+ rank config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1 TR_DR0p40             0.4    0.91157        0.06678           0.028418         0.988499        0.868517     0.947952  0.565027  0.680867  0.737547         1.010577         5.0             12.0  111121

@@ -1,0 +1,19 @@
+COMPLETED
+ENVIRONMENT=KAGGLE
+SELECTED_MODEL=CNN_GRU
+EVALUATION_PHASE=WINDOW_SENSITIVITY_W40_F2_F5
+CONFIG_ID=GRU_FINAL
+RUNS=6
+AUTOMATIC_RESUME=True
+TRAIN_BATCH_SIZE=512
+PRED_BATCH_SIZE=1024
+WINDOW_LENGTH=40
+BALANCE_Q=4535
+BALANCE_POLICY=dynamic_per_window
+FINAL_CONFUSION_DIR=/kaggle/working/GRU_WINDOW_SENSITIVITY_W40_F2_F5/FINAL_CONFUSION_MATRICES
+FINAL_DETAILED_DIR=/kaggle/working/GRU_WINDOW_SENSITIVITY_W40_F2_F5/FINAL_DETAILED_REPORTS
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+WINDOW-SENSITIVITY SUMMARY BY VALIDATION SOFT MAE:
+config_id configuration_value  soft_mean  soft_sd_runs  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  argmax_sd_runs  argmax_sd_folds  argmax_seed_sd_mean  acc_mean  acc_sd_runs  acc_sd_folds  acc_seed_sd_mean  a05_mean  a05_sd_runs  a05_sd_folds  a05_seed_sd_mean  a10_mean  a10_sd_runs  a10_sd_folds  a10_seed_sd_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+GRU_FINAL         FINAL_FIXED   0.838738      0.032353       0.039108           0.012104         0.866392        0.811085     0.875262        0.045328         0.055601             0.013026  0.578374     0.029579      0.035112          0.011336  0.699312     0.025775      0.032627          0.005658  0.758946     0.013793       0.01684          0.004482         0.883958    5.666667        12.666667  214929

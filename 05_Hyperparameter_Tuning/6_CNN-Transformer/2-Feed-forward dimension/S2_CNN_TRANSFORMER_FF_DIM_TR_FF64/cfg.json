@@ -1,0 +1,252 @@
+{
+  "protocol_id": "VARIANT_B_STAGE2_M4_M7_SEQUENTIAL_FULL_AUDIT_V2",
+  "created_utc": "2026-09-29T07:28:22.617472Z",
+  "environment": "KAGGLE",
+  "dataset_path": "/kaggle/input/datasets/sergiychuk/17-classes-plan-b/REZULT/20/data_neiron_20.csv",
+  "output_dir": "/kaggle/working/S2_CNN_TRANSFORMER_FF_DIM_TR_FF64",
+  "zip_path": "/kaggle/working/S2_CNN_TRANSFORMER_FF_DIM_TR_FF64.zip",
+  "selected_model": "CNN_TRANSFORMER",
+  "tuning_parameter": "FF_DIM",
+  "all_configs": [
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_TRANSFORMER",
+      "config_id": "TR_FF64",
+      "tuning_parameter": "FF_DIM",
+      "candidate_value": "64",
+      "num_heads": 2,
+      "ff_dim": 64,
+      "transformer_dropout": 0.1,
+      "transformer_blocks": 1,
+      "key_dim": 16
+    },
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_TRANSFORMER",
+      "config_id": "TR_FF96",
+      "tuning_parameter": "FF_DIM",
+      "candidate_value": "96",
+      "num_heads": 2,
+      "ff_dim": 96,
+      "transformer_dropout": 0.1,
+      "transformer_blocks": 1,
+      "key_dim": 16
+    },
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_TRANSFORMER",
+      "config_id": "TR_FF128",
+      "tuning_parameter": "FF_DIM",
+      "candidate_value": "128",
+      "num_heads": 2,
+      "ff_dim": 128,
+      "transformer_dropout": 0.1,
+      "transformer_blocks": 1,
+      "key_dim": 16
+    },
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_TRANSFORMER",
+      "config_id": "TR_FF192",
+      "tuning_parameter": "FF_DIM",
+      "candidate_value": "192",
+      "num_heads": 2,
+      "ff_dim": 192,
+      "transformer_dropout": 0.1,
+      "transformer_blocks": 1,
+      "key_dim": 16
+    },
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_TRANSFORMER",
+      "config_id": "TR_FF256",
+      "tuning_parameter": "FF_DIM",
+      "candidate_value": "256",
+      "num_heads": 2,
+      "ff_dim": 256,
+      "transformer_dropout": 0.1,
+      "transformer_blocks": 1,
+      "key_dim": 16
+    }
+  ],
+  "all_config_ids": [
+    "TR_FF64",
+    "TR_FF96",
+    "TR_FF128",
+    "TR_FF192",
+    "TR_FF256"
+  ],
+  "config_ids_to_run": [
+    "TR_FF64"
+  ],
+  "configs_run_on_this_computer": [
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_TRANSFORMER",
+      "config_id": "TR_FF64",
+      "tuning_parameter": "FF_DIM",
+      "candidate_value": "64",
+      "num_heads": 2,
+      "ff_dim": 64,
+      "transformer_dropout": 0.1,
+      "transformer_blocks": 1,
+      "key_dim": 16
+    }
+  ],
+  "tuning_folds": [
+    {
+      "fold_id": 1,
+      "role": "TUNE",
+      "val_pairs": [
+        "20-21",
+        "22-24"
+      ]
+    },
+    {
+      "fold_id": 3,
+      "role": "TUNE",
+      "val_pairs": [
+        "20-26",
+        "24-25"
+      ]
+    },
+    {
+      "fold_id": 4,
+      "role": "TUNE",
+      "val_pairs": [
+        "21-22",
+        "25-26"
+      ]
+    }
+  ],
+  "run_seeds": [
+    42,
+    43,
+    44
+  ],
+  "balance_seed": 20260922,
+  "q": 4575,
+  "q_nonzero": 4575,
+  "min_zero": 14518,
+  "q_zero": 7259,
+  "fixed_cnn_depth": 5,
+  "fixed_cnn_filters": [
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "fixed_kernel_size": 5,
+  "fixed_head_dropout": 0.5,
+  "fixed_gaussian_noise": 0.05,
+  "fixed_learning_rate": 0.00075,
+  "fixed_l2": 0.0003,
+  "fixed_dense_units": 64,
+  "fixed_label_smoothing": 0.0,
+  "fixed_distance_aware_lambda": 2.0,
+  "epochs": 50,
+  "batch_size": 1024,
+  "automatic_resume": true,
+  "resume_save_every_epochs": 1,
+  "delete_resume_checkpoint_after_success": true,
+  "recover_completed_legacy_runs_from_runs_csv": true,
+  "audit_files": {
+    "pre": "/kaggle/working/S2_CNN_TRANSFORMER_FF_DIM_TR_FF64/pre.csv",
+    "post": "/kaggle/working/S2_CNN_TRANSFORMER_FF_DIM_TR_FF64/post.csv",
+    "bal": "/kaggle/working/S2_CNN_TRANSFORMER_FF_DIM_TR_FF64/bal.csv",
+    "balance_summary": "/kaggle/working/S2_CNN_TRANSFORMER_FF_DIM_TR_FF64/balance_summary.csv",
+    "fold_audit": "/kaggle/working/S2_CNN_TRANSFORMER_FF_DIM_TR_FF64/faudit.csv",
+    "integrity": "/kaggle/working/S2_CNN_TRANSFORMER_FF_DIM_TR_FF64/integrity.txt"
+  }
+}

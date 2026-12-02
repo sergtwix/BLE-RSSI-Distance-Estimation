@@ -1,0 +1,12 @@
+VARIANT B — STAGE 2 — M4/M7 FULL DATASET AUDIT
+====================================================================================================
+Dataset: /kaggle/input/datasets/sergchukh/17-classes-plan-b/REZULT/20/data_neiron_20.csv
+Raw rows: 1679499
+Balanced rows: 1555500
+q_nonzero: 4575
+min_zero: 14518
+q_zero: 7259
+q_final: 4575
+balance_seed: 20260922
+PASS: exact 10 pair groups, 17 classes, scenarios 0/1/2.
+PASS: 0 m uses scenario 2 only; non-zero uses scenarios 0/1 only.

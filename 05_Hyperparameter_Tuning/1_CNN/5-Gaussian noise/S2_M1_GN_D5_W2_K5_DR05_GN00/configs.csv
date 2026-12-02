@@ -1,0 +1,2 @@
+﻿config_id,gaussian_noise,fixed_head_dropout,fixed_kernel_size,depth,filters,folds,params,soft_mean,soft_sd_folds,soft_worst_fold,soft_best_fold,soft_seed_sd_mean,argmax_mean,acc_mean,a05_mean,a10_mean,worst_pair_mean,epoch_mean,epochs_ran_mean
+GN00,0.0,0.5,5,5,64|64|64|64|64,3,90065,0.9834322035312653,0.05940521993827108,1.0474188327789307,0.9300317962964376,0.01845269820216284,0.9775261614057754,0.5631229686774528,0.6710082502946534,0.7288571020393585,1.0700969497362773,15.333333333333334,22.333333333333332

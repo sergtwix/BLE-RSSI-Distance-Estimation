@@ -1,0 +1,204 @@
+{
+  "protocol_id": "VARIANT_B_STAGE2_M4_M7_SEQUENTIAL_FULL_AUDIT_V2",
+  "created_utc": "2026-09-28T21:55:21.627641Z",
+  "environment": "KAGGLE",
+  "dataset_path": "/kaggle/input/datasets/schukh/17-classes-plan-b/REZULT/20/data_neiron_20.csv",
+  "output_dir": "/kaggle/working/S2_CNN_GRU_TEMPORAL_AGGREGATION_GRU_AGG_LAST",
+  "zip_path": "/kaggle/working/S2_CNN_GRU_TEMPORAL_AGGREGATION_GRU_AGG_LAST.zip",
+  "selected_model": "CNN_GRU",
+  "tuning_parameter": "TEMPORAL_AGGREGATION",
+  "all_configs": [
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_GRU",
+      "config_id": "GRU_AGG_LAST",
+      "tuning_parameter": "TEMPORAL_AGGREGATION",
+      "candidate_value": "LAST",
+      "gru_units": 160,
+      "post_gru_dropout": 0.2,
+      "recurrent_dropout": 0.0,
+      "aggregation": "LAST",
+      "layer_structure": "G1",
+      "gru_layers": 1,
+      "second_gru_units": 0
+    },
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_GRU",
+      "config_id": "GRU_AGG_GAP",
+      "tuning_parameter": "TEMPORAL_AGGREGATION",
+      "candidate_value": "GAP",
+      "gru_units": 160,
+      "post_gru_dropout": 0.2,
+      "recurrent_dropout": 0.0,
+      "aggregation": "GAP",
+      "layer_structure": "G1",
+      "gru_layers": 1,
+      "second_gru_units": 0
+    },
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_GRU",
+      "config_id": "GRU_AGG_GAP_MAX",
+      "tuning_parameter": "TEMPORAL_AGGREGATION",
+      "candidate_value": "GAP_MAX",
+      "gru_units": 160,
+      "post_gru_dropout": 0.2,
+      "recurrent_dropout": 0.0,
+      "aggregation": "GAP_MAX",
+      "layer_structure": "G1",
+      "gru_layers": 1,
+      "second_gru_units": 0
+    }
+  ],
+  "all_config_ids": [
+    "GRU_AGG_LAST",
+    "GRU_AGG_GAP",
+    "GRU_AGG_GAP_MAX"
+  ],
+  "config_ids_to_run": [
+    "GRU_AGG_LAST"
+  ],
+  "configs_run_on_this_computer": [
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_GRU",
+      "config_id": "GRU_AGG_LAST",
+      "tuning_parameter": "TEMPORAL_AGGREGATION",
+      "candidate_value": "LAST",
+      "gru_units": 160,
+      "post_gru_dropout": 0.2,
+      "recurrent_dropout": 0.0,
+      "aggregation": "LAST",
+      "layer_structure": "G1",
+      "gru_layers": 1,
+      "second_gru_units": 0
+    }
+  ],
+  "tuning_folds": [
+    {
+      "fold_id": 1,
+      "role": "TUNE",
+      "val_pairs": [
+        "20-21",
+        "22-24"
+      ]
+    },
+    {
+      "fold_id": 3,
+      "role": "TUNE",
+      "val_pairs": [
+        "20-26",
+        "24-25"
+      ]
+    },
+    {
+      "fold_id": 4,
+      "role": "TUNE",
+      "val_pairs": [
+        "21-22",
+        "25-26"
+      ]
+    }
+  ],
+  "run_seeds": [
+    42,
+    43,
+    44
+  ],
+  "balance_seed": 20260922,
+  "q": 4575,
+  "q_nonzero": 4575,
+  "min_zero": 14518,
+  "q_zero": 7259,
+  "fixed_cnn_depth": 5,
+  "fixed_cnn_filters": [
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "fixed_kernel_size": 5,
+  "fixed_head_dropout": 0.5,
+  "fixed_gaussian_noise": 0.05,
+  "fixed_learning_rate": 0.00075,
+  "fixed_l2": 0.0003,
+  "fixed_dense_units": 64,
+  "fixed_label_smoothing": 0.0,
+  "fixed_distance_aware_lambda": 2.0,
+  "epochs": 50,
+  "batch_size": 1024,
+  "automatic_resume": true,
+  "resume_save_every_epochs": 1,
+  "delete_resume_checkpoint_after_success": true,
+  "recover_completed_legacy_runs_from_runs_csv": true,
+  "audit_files": {
+    "pre": "/kaggle/working/S2_CNN_GRU_TEMPORAL_AGGREGATION_GRU_AGG_LAST/pre.csv",
+    "post": "/kaggle/working/S2_CNN_GRU_TEMPORAL_AGGREGATION_GRU_AGG_LAST/post.csv",
+    "bal": "/kaggle/working/S2_CNN_GRU_TEMPORAL_AGGREGATION_GRU_AGG_LAST/bal.csv",
+    "balance_summary": "/kaggle/working/S2_CNN_GRU_TEMPORAL_AGGREGATION_GRU_AGG_LAST/balance_summary.csv",
+    "fold_audit": "/kaggle/working/S2_CNN_GRU_TEMPORAL_AGGREGATION_GRU_AGG_LAST/faudit.csv",
+    "integrity": "/kaggle/working/S2_CNN_GRU_TEMPORAL_AGGREGATION_GRU_AGG_LAST/integrity.txt"
+  }
+}

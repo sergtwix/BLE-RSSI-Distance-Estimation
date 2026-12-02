@@ -1,0 +1,131 @@
+{
+  "protocol_id": "VARIANT_B_STAGE2_M1_LEARNING_RATE_D5_W2_K5_DR05_GNSEL_V1",
+  "stage": "S2",
+  "model": "M1_CNN",
+  "tuning_stage": "LEARNING_RATE",
+  "base_output_tag": "S2_M1_LR_D5_W2_K5_DR05",
+  "output_tag": "S2_M1_LR_D5_W2_K5_DR05_GN05_BASELINE_LR50_BASELINE_LR75",
+  "learning_rate_ids_to_run": [
+    "LR50_BASELINE",
+    "LR75"
+  ],
+  "selected_depth_source": "D5",
+  "fixed_depth": 5,
+  "selected_width_source": "W2",
+  "fixed_filters": [
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "selected_kernel_source": "K5",
+  "fixed_kernel_size": 5,
+  "selected_dropout_source": "DR05",
+  "fixed_head_dropout": 0.5,
+  "selected_gaussian_source": "GN05_BASELINE",
+  "fixed_gaussian_noise": 0.05,
+  "previous_stage_learning_rate": 0.0001,
+  "dataset_configuration": "OVERALL",
+  "data_file": "/kaggle/input/datasets/sergchu/17-classes-plan-b/REZULT/20/data_neiron_20.csv",
+  "environment": "KAGGLE",
+  "window": 20,
+  "num_classes": 17,
+  "distance_step_m": 0.5,
+  "expected_pairs": [
+    "20-21",
+    "20-24",
+    "20-26",
+    "21-22",
+    "21-25",
+    "22-24",
+    "22-26",
+    "24-25",
+    "24-26",
+    "25-26"
+  ],
+  "expected_scenarios": [
+    0,
+    1,
+    2
+  ],
+  "run_seeds": [
+    42,
+    43,
+    44
+  ],
+  "balance_seed": 20260922,
+  "q_nonzero": 4575,
+  "min_zero": 14518,
+  "q_zero": 7259,
+  "q_final": 4575,
+  "rows_per_pair_class": 9150,
+  "tuning_folds": [
+    {
+      "fold_id": 1,
+      "role": "TUNE",
+      "val_pairs": [
+        "20-21",
+        "22-24"
+      ]
+    },
+    {
+      "fold_id": 3,
+      "role": "TUNE",
+      "val_pairs": [
+        "20-26",
+        "24-25"
+      ]
+    },
+    {
+      "fold_id": 4,
+      "role": "TUNE",
+      "val_pairs": [
+        "21-22",
+        "25-26"
+      ]
+    }
+  ],
+  "learning_rate_configs": [
+    {
+      "config_id": "LR50_BASELINE",
+      "description": "INITIAL_LR_0.00050_BASELINE_REQUESTED",
+      "initial_learning_rate": 0.0005
+    },
+    {
+      "config_id": "LR75",
+      "description": "INITIAL_LR_0.00075",
+      "initial_learning_rate": 0.00075
+    },
+    {
+      "config_id": "LR100",
+      "description": "INITIAL_LR_0.00100",
+      "initial_learning_rate": 0.001
+    },
+    {
+      "config_id": "LR150",
+      "description": "INITIAL_LR_0.00150",
+      "initial_learning_rate": 0.0015
+    }
+  ],
+  "learning_rate_ids": [
+    "LR50_BASELINE",
+    "LR75"
+  ],
+  "epochs": 50,
+  "batch_size": 512,
+  "label_smoothing": 0.05,
+  "dense_units": 64,
+  "regularization": 0.0003,
+  "early_stop_monitor": "val_soft_mae_m",
+  "early_stop_patience": 7,
+  "reduce_lr_monitor": "val_soft_mae_m",
+  "reduce_lr_patience": 4,
+  "use_class_weights": false,
+  "save_model_files": false,
+  "primary_metric": "mean validation Soft MAE [m] across tuning folds",
+  "secondary_metric": "mean validation Argmax MAE [m]",
+  "tie_support": "worst-fold validation Soft MAE [m]",
+  "stability_support": "Soft-MAE SD across folds and mean within-fold seed SD",
+  "run_timestamp": "2026-09-27_02-47-01"
+}

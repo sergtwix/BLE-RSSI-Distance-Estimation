@@ -1,0 +1,10 @@
+COMPLETED
+ENVIRONMENT=GOOGLE_COLAB
+SELECTED_MODEL=CNN_GRU
+TUNING_PARAMETER=POST_GRU_DROPOUT
+CONFIG_IDS_TO_RUN=['GRU_PDR0p40']
+RUNS=9
+
+RANKING BY VALIDATION SOFT MAE:
+ rank   config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1 GRU_PDR0p40             0.4   0.905848        0.06898           0.029326         0.985098        0.859315     0.942663  0.572212  0.688396  0.740001         0.999745    4.444444        11.444444  204689

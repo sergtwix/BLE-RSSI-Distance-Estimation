@@ -1,0 +1,23 @@
+VARIANT B Stage 2 M1_CNN L2 tuning completed successfully.
+Timestamp: 2026-09-27T13:16:14.227011
+Protocol: VARIANT_B_STAGE2_M1_L2_D5_W2_K5_DR05_GN05_LRSEL_V1
+Output tag: S2_M1_L2_D5_W2_K5_DR05_GN05_LR75_L2_0030
+Dataset: OVERALL
+Fixed depth: 5
+Fixed filters: [64, 64, 64, 64, 64]
+Fixed kernel size: 5
+Fixed head dropout: 0.5
+Fixed Gaussian noise: 0.05
+Selected learning-rate source: LR75
+Fixed learning rate: 0.00075
+L2 configs: ['L2_0030']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Model files: not saved.
+Confusion matrices: validation only; saved for every run.
+Primary-metric L2 leader: L2_0030
+Leader L2 regularisation: 0.00300000
+Mean validation Soft MAE: 0.976541820 m
+Soft MAE SD across folds: 0.039760416 m
+Mean within-fold seed SD: 0.031172566 m

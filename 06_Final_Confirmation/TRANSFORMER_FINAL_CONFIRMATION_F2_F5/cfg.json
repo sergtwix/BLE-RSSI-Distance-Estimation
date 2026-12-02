@@ -1,0 +1,140 @@
+{
+  "protocol_id": "VARIANT_B_TRANSFORMER_FINAL_CONFIRMATION_F2_F5_V1",
+  "created_utc": "2026-09-29T17:24:38.755653Z",
+  "environment": "KAGGLE",
+  "dataset_path": "/kaggle/input/datasets/valentynapolumyarok/17-classes-plan-b/REZULT/20/data_neiron_20.csv",
+  "output_dir": "/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5",
+  "zip_path": "/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5.zip",
+  "selected_model": "CNN_TRANSFORMER",
+  "evaluation_phase": "FINAL_CONFIRMATION_F2_F5",
+  "fixed_configs": [
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_TRANSFORMER",
+      "config_id": "TRANSFORMER_FINAL",
+      "evaluation_phase": "FINAL_CONFIRMATION_F2_F5",
+      "configuration_value": "FINAL_FIXED",
+      "num_heads": 2,
+      "ff_dim": 96,
+      "transformer_dropout": 0.0,
+      "transformer_blocks": 1,
+      "key_dim": 16
+    }
+  ],
+  "fixed_config_ids": [
+    "TRANSFORMER_FINAL"
+  ],
+  "config_ids_run": [
+    "TRANSFORMER_FINAL"
+  ],
+  "fixed_configs_run": [
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_TRANSFORMER",
+      "config_id": "TRANSFORMER_FINAL",
+      "evaluation_phase": "FINAL_CONFIRMATION_F2_F5",
+      "configuration_value": "FINAL_FIXED",
+      "num_heads": 2,
+      "ff_dim": 96,
+      "transformer_dropout": 0.0,
+      "transformer_blocks": 1,
+      "key_dim": 16
+    }
+  ],
+  "confirmation_folds": [
+    {
+      "fold_id": 2,
+      "role": "CONF",
+      "val_pairs": [
+        "20-24",
+        "22-26"
+      ]
+    },
+    {
+      "fold_id": 5,
+      "role": "CONF",
+      "val_pairs": [
+        "21-25",
+        "24-26"
+      ]
+    }
+  ],
+  "run_seeds": [
+    42,
+    43,
+    44
+  ],
+  "balance_seed": 20260922,
+  "q": 4575,
+  "q_nonzero": 4575,
+  "min_zero": 14518,
+  "q_zero": 7259,
+  "fixed_cnn_depth": 5,
+  "fixed_cnn_filters": [
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "fixed_kernel_size": 5,
+  "fixed_head_dropout": 0.5,
+  "fixed_gaussian_noise": 0.05,
+  "fixed_learning_rate": 0.00075,
+  "fixed_l2": 0.0003,
+  "fixed_dense_units": 64,
+  "fixed_label_smoothing": 0.0,
+  "fixed_distance_aware_lambda": 2.0,
+  "epochs": 50,
+  "train_batch_size": 512,
+  "pred_batch_size": 1024,
+  "save_final_model": true,
+  "save_detailed_reports": true,
+  "save_analysis_plots": true,
+  "expected_balance_q": 4575,
+  "use_dynamic_balance_q": false,
+  "balance_policy": "fixed_w20_q4575",
+  "window_length": 20,
+  "automatic_resume": true,
+  "resume_save_every_epochs": 1,
+  "delete_resume_checkpoint_after_success": true,
+  "recover_completed_legacy_runs_from_runs_csv": true,
+  "audit_files": {
+    "pre": "/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5/pre.csv",
+    "post": "/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5/post.csv",
+    "bal": "/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5/bal.csv",
+    "balance_summary": "/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5/balance_summary.csv",
+    "fold_audit": "/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5/faudit.csv",
+    "integrity": "/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5/integrity.txt"
+  }
+}

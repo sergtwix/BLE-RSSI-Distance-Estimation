@@ -1,0 +1,144 @@
+{
+  "protocol_id": "VARIANT_B_GRU_WINDOW_SENSITIVITY_W30_F2_F5_V2",
+  "created_utc": "2026-09-29T22:58:52.569492Z",
+  "environment": "KAGGLE",
+  "dataset_path": "/kaggle/input/datasets/sergiychuk/17-classes-plan-b/REZULT/30/data_neiron_30.csv",
+  "output_dir": "/kaggle/working/GRU_WINDOW_SENSITIVITY_W30_F2_F5",
+  "zip_path": "/kaggle/working/GRU_WINDOW_SENSITIVITY_W30_F2_F5.zip",
+  "selected_model": "CNN_GRU",
+  "evaluation_phase": "WINDOW_SENSITIVITY_W30_F2_F5",
+  "fixed_configs": [
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_GRU",
+      "config_id": "GRU_FINAL",
+      "evaluation_phase": "WINDOW_SENSITIVITY_W30_F2_F5",
+      "configuration_value": "FINAL_FIXED",
+      "gru_units": 160,
+      "post_gru_dropout": 0.2,
+      "recurrent_dropout": 0.0,
+      "aggregation": "GAP_MAX",
+      "layer_structure": "G1",
+      "gru_layers": 1,
+      "second_gru_units": 0
+    }
+  ],
+  "fixed_config_ids": [
+    "GRU_FINAL"
+  ],
+  "config_ids_run": [
+    "GRU_FINAL"
+  ],
+  "fixed_configs_run": [
+    {
+      "cnn_depth": 5,
+      "filters": [
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "kernel_size": 5,
+      "head_dropout": 0.5,
+      "gaussian_noise": 0.05,
+      "learning_rate": 0.00075,
+      "l2": 0.0003,
+      "dense_units": 64,
+      "label_smoothing": 0.0,
+      "distance_aware_lambda": 2.0,
+      "architecture": "CNN_GRU",
+      "config_id": "GRU_FINAL",
+      "evaluation_phase": "WINDOW_SENSITIVITY_W30_F2_F5",
+      "configuration_value": "FINAL_FIXED",
+      "gru_units": 160,
+      "post_gru_dropout": 0.2,
+      "recurrent_dropout": 0.0,
+      "aggregation": "GAP_MAX",
+      "layer_structure": "G1",
+      "gru_layers": 1,
+      "second_gru_units": 0
+    }
+  ],
+  "confirmation_folds": [
+    {
+      "fold_id": 2,
+      "role": "CONF",
+      "val_pairs": [
+        "20-24",
+        "22-26"
+      ]
+    },
+    {
+      "fold_id": 5,
+      "role": "CONF",
+      "val_pairs": [
+        "21-25",
+        "24-26"
+      ]
+    }
+  ],
+  "run_seeds": [
+    42,
+    43,
+    44
+  ],
+  "balance_seed": 20260922,
+  "q": 4555,
+  "q_nonzero": 4555,
+  "min_zero": 14458,
+  "q_zero": 7229,
+  "fixed_cnn_depth": 5,
+  "fixed_cnn_filters": [
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "fixed_kernel_size": 5,
+  "fixed_head_dropout": 0.5,
+  "fixed_gaussian_noise": 0.05,
+  "fixed_learning_rate": 0.00075,
+  "fixed_l2": 0.0003,
+  "fixed_dense_units": 64,
+  "fixed_label_smoothing": 0.0,
+  "fixed_distance_aware_lambda": 2.0,
+  "epochs": 50,
+  "train_batch_size": 512,
+  "pred_batch_size": 1024,
+  "save_final_model": true,
+  "save_detailed_reports": true,
+  "save_analysis_plots": true,
+  "expected_balance_q": null,
+  "use_dynamic_balance_q": true,
+  "balance_policy": "dynamic_per_window",
+  "window_length": 30,
+  "automatic_resume": true,
+  "resume_save_every_epochs": 1,
+  "delete_resume_checkpoint_after_success": true,
+  "recover_completed_legacy_runs_from_runs_csv": true,
+  "audit_files": {
+    "pre": "/kaggle/working/GRU_WINDOW_SENSITIVITY_W30_F2_F5/pre.csv",
+    "post": "/kaggle/working/GRU_WINDOW_SENSITIVITY_W30_F2_F5/post.csv",
+    "bal": "/kaggle/working/GRU_WINDOW_SENSITIVITY_W30_F2_F5/bal.csv",
+    "balance_summary": "/kaggle/working/GRU_WINDOW_SENSITIVITY_W30_F2_F5/balance_summary.csv",
+    "fold_audit": "/kaggle/working/GRU_WINDOW_SENSITIVITY_W30_F2_F5/faudit.csv",
+    "integrity": "/kaggle/working/GRU_WINDOW_SENSITIVITY_W30_F2_F5/integrity.txt"
+  }
+}

@@ -1,0 +1,23 @@
+VARIANT B Stage 2 M1_CNN kernel-size tuning after selected D5 + W2 completed successfully.
+Timestamp: 2026-09-26T16:56:26.787819
+Protocol: VARIANT_B_STAGE2_M1_KERNEL_D5_W2_V1
+Output tag: S2_M1_K_D5_W2_K5
+Dataset: OVERALL
+Selected depth source: D5
+Fixed depth: 5
+Selected width source: W2
+Fixed filters: [64, 64, 64, 64, 64]
+Kernels: ['K5']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Dynamic balance q: 4575
+Rows per pair/class: 9150
+Model files: not saved.
+Confusion matrices: validation only; saved for every run.
+Primary-metric kernel leader: K5
+Leader kernel size: 5
+Leader filters: 64|64|64|64|64
+Mean validation Soft MAE: 0.979991953 m
+Soft MAE SD across folds: 0.049465369 m
+Mean within-fold seed SD: 0.017210438 m

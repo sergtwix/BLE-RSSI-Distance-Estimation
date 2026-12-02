@@ -1,0 +1,12 @@
+COMPLETED
+ENVIRONMENT=KAGGLE
+SELECTED_MODEL=CNN_TRANSFORMER
+TUNING_PARAMETER=FF_DIM
+CONFIG_IDS_TO_RUN=['TR_FF96']
+RUNS=9
+AUTOMATIC_RESUME=True
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+RANKING BY VALIDATION SOFT MAE:
+ rank config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1   TR_FF96              96   0.900961       0.087175           0.004857          1.00016        0.836558     0.937025   0.57458  0.690139  0.744873          0.98802    5.666667        12.666667  111121

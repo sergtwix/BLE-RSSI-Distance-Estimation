@@ -1,0 +1,25 @@
+VARIANT B Stage 2 M1_CNN head-dropout tuning after selected D5 + W2 + K5 completed successfully.
+Timestamp: 2026-09-27T02:19:27.804591
+Protocol: VARIANT_B_STAGE2_M1_HEAD_DROPOUT_D5_W2_K5_V1
+Output tag: S2_M1_DR_D5_W2_K5_DR06
+Dataset: OVERALL
+Selected depth source: D5
+Fixed depth: 5
+Selected width source: W2
+Fixed filters: [64, 64, 64, 64, 64]
+Selected kernel source: K5
+Fixed kernel size: 5
+Dropouts: ['DR06']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Dynamic balance q: 4575
+Rows per pair/class: 9150
+Model files: not saved.
+Confusion matrices: validation only; saved for every run.
+Primary-metric dropout leader: DR06
+Leader head dropout: 0.60
+Leader filters: 64|64|64|64|64
+Mean validation Soft MAE: 0.977976369 m
+Soft MAE SD across folds: 0.062431274 m
+Mean within-fold seed SD: 0.011767910 m

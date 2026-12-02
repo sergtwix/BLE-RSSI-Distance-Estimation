@@ -1,0 +1,2 @@
+﻿position,config_id,head_dropout,fixed_kernel_size,depth,filters,folds,params,soft_mean,soft_sd_folds,soft_worst_fold,soft_best_fold,soft_seed_sd_mean,argmax_mean,acc_mean,a05_mean,a10_mean,worst_pair_mean,epoch_mean,epochs_ran_mean,rank_soft_mae,rank_soft_sd_folds,rank_seed_stability,rank_argmax_mae,rank_worst_fold_soft
+1,DR04_BASELINE,0.4,5,5,64|64|64|64|64,3,90065,0.9799919525782267,0.04946536893845912,1.036243697007497,0.9432853658994039,0.017210437522941404,0.9712941514121161,0.5695674845530198,0.6739044251580414,0.7322229365334477,1.0726432535383437,15.0,22.0,1,1,1,1,1

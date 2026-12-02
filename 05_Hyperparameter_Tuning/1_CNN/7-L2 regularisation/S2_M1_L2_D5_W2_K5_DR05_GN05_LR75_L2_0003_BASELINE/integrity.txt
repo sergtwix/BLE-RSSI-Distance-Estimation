@@ -1,0 +1,25 @@
+VARIANT B — STAGE 2 — M1 L2 D5 W2 K5 DR05 GN05 — DATASET INTEGRITY REPORT
+====================================================================================================
+Timestamp: 2026-09-27T10:02:10.072867
+Data file: /kaggle/input/datasets/sergchu/17-classes-plan-b/REZULT/20/data_neiron_20.csv
+Rows loaded: 1679499
+Columns: ['x1', 'x2', 'x3', 'x4', 'x5', 'x6', 'x7', 'x8', 'x9', 'x10', 'x11', 'x12', 'x13', 'x14', 'x15', 'x16', 'x17', 'x18', 'x19', 'x20', 'distance', 'pair_group', 'scenario']
+PASS: RSSI features are numeric and finite.
+PASS: all 17 distance classes are present.
+PASS: all 10 physical pair groups are present.
+PASS: scenarios 0, 1 and 2 are present.
+PASS: scenario semantics match Variant B Overall dataset.
+PASS: every expected pair/class/scenario cell exists.
+
+DYNAMIC BALANCING
+====================================================================================================
+q_nonzero: 4575
+min_zero: 14518
+q_zero: 7259
+q_final: 4575
+rows_per_pair_class: 9150
+balanced_rows: 1555500
+balance_seed: 20260922
+Dataset configuration: OVERALL
+0 m: scenario 2 only; 2q windows per pair.
+0.5..8.0 m: scenario 0=q and scenario 1=q per pair/distance.

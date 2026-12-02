@@ -1,0 +1,12 @@
+COMPLETED
+ENVIRONMENT=GOOGLE_COLAB
+SELECTED_MODEL=CNN_TRANSFORMER
+TUNING_PARAMETER=TRANSFORMER_BLOCKS
+CONFIG_IDS_TO_RUN=['TR_B2']
+RUNS=9
+AUTOMATIC_RESUME=True
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+RANKING BY VALIDATION SOFT MAE:
+ rank config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1     TR_B2               2   0.911942       0.069635           0.024201         0.989753        0.855483     0.939286  0.571585  0.683288  0.739737         1.013672    4.111111        11.111111  132177

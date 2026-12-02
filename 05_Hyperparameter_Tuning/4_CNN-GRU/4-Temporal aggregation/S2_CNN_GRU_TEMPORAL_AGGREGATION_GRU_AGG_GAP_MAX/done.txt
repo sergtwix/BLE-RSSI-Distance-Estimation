@@ -1,0 +1,12 @@
+COMPLETED
+ENVIRONMENT=KAGGLE
+SELECTED_MODEL=CNN_GRU
+TUNING_PARAMETER=TEMPORAL_AGGREGATION
+CONFIG_IDS_TO_RUN=['GRU_AGG_GAP_MAX']
+RUNS=9
+AUTOMATIC_RESUME=True
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+RANKING BY VALIDATION SOFT MAE:
+ rank       config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1 GRU_AGG_GAP_MAX         GAP_MAX   0.899441       0.072943           0.008147         0.983607        0.854557     0.939301  0.564202  0.685886   0.74316         0.962625    7.111111        14.111111  214929

@@ -1,0 +1,10 @@
+COMPLETED
+ENVIRONMENT=KAGGLE
+SELECTED_MODEL=CNN_GRU
+TUNING_PARAMETER=POST_GRU_DROPOUT
+CONFIG_IDS_TO_RUN=['GRU_PDR0p30']
+RUNS=9
+
+RANKING BY VALIDATION SOFT MAE:
+ rank   config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1 GRU_PDR0p30             0.3   0.927381       0.080204            0.01764         1.019423         0.87248     0.958569  0.559238  0.677327  0.733974         1.014184    5.555556        12.555556  204689

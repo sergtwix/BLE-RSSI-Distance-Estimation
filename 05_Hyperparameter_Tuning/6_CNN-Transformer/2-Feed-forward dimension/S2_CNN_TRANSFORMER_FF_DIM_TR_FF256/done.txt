@@ -1,0 +1,12 @@
+COMPLETED
+ENVIRONMENT=GOOGLE_COLAB
+SELECTED_MODEL=CNN_TRANSFORMER
+TUNING_PARAMETER=FF_DIM
+CONFIG_IDS_TO_RUN=['TR_FF256']
+RUNS=9
+AUTOMATIC_RESUME=True
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+RANKING BY VALIDATION SOFT MAE:
+ rank config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1  TR_FF256             256    0.91223       0.070342           0.006383          0.99344        0.870362     0.944247  0.561665   0.67966  0.737049          1.00308    5.444444        12.444444  131761

@@ -1,0 +1,18 @@
+VARIANT B Stage 1 completed successfully.
+Timestamp: 2026-09-26T06:58:54.615397
+Models: ['M4_CNN_GRU']
+Seeds: [42, 43, 44]
+Folds: 5 predefined folds; 8 TRAIN + 2 VALIDATION pairs.
+TEST: not used.
+Dynamic balance q: 4575
+Rows per pair/class: 9150
+Model files: not saved.
+Confusion matrices: saved for every run.
+
+PUBLICATION SUBSET
+Derived from existing Stage-1 runs; no retraining.
+Published model: M4_CNN_GRU
+Retained folds: F1, F3, F4 (TUNE); excluded F2 and F5.
+Retained seeds: 42, 43, 44. Retained runs: 9.
+Summaries recalculated: seeds first, then folds (sample SD).
+Original training record above is preserved for provenance.

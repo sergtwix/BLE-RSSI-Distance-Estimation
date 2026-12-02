@@ -1,0 +1,16 @@
+VARIANT B Stage 2 M1_CNN depth tuning completed successfully.
+Timestamp: 2026-09-26T07:50:48.740760
+Protocol: VARIANT_B_STAGE2_M1_DEPTH_V1
+Output tag: S2_M1_D_D1_D2_D3_D4_D5_D6
+Dataset: OVERALL
+Depths: ['D1', 'D2', 'D3', 'D4', 'D5', 'D6']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Dynamic balance q: 4575
+Rows per pair/class: 9150
+Model files: not saved.
+Confusion matrices: validation only; saved for every run.
+Selected config: D5
+Selected depth: 5
+Mean validation Soft MAE: 0.981769886 m

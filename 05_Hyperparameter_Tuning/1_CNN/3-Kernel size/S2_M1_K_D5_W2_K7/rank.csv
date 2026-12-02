@@ -1,0 +1,2 @@
+﻿position,config_id,kernel_size,depth,filters,folds,params,soft_mean,soft_sd_folds,soft_worst_fold,soft_best_fold,soft_seed_sd_mean,argmax_mean,acc_mean,a05_mean,a10_mean,worst_pair_mean,epoch_mean,epochs_ran_mean,rank_soft_mae,rank_soft_sd_folds,rank_seed_stability,rank_argmax_mae,rank_worst_fold_soft
+1,K7,7,5,64|64|64|64|64,3,123345,0.9855099850230746,0.05960943533625121,1.051438440879186,0.935417890548706,0.019737027445919642,0.9888176321983337,0.5613964784456588,0.6707221686488802,0.7280920747169543,1.0808244678709242,12.888888888888888,19.88888888888889,1,1,1,1,1

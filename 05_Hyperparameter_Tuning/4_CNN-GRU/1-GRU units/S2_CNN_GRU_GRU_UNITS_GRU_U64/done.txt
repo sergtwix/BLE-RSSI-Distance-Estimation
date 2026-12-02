@@ -1,0 +1,10 @@
+COMPLETED
+ENVIRONMENT=KAGGLE
+SELECTED_MODEL=CNN_GRU
+TUNING_PARAMETER=GRU_UNITS
+CONFIG_IDS_TO_RUN=['GRU_U64']
+RUNS=9
+
+RANKING BY VALIDATION SOFT MAE:
+ rank config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1   GRU_U64              64   0.913278       0.073691           0.022175         0.997518        0.860764     0.950351  0.570301  0.682723  0.736715         1.007084    5.444444        12.444444  115025

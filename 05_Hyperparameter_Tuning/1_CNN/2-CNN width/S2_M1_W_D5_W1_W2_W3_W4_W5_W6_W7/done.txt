@@ -1,0 +1,20 @@
+VARIANT B Stage 2 M1_CNN width tuning after selected D5 completed successfully.
+Timestamp: 2026-09-26T12:11:46.175223
+Protocol: VARIANT_B_STAGE2_M1_WIDTH_D5_V1
+Output tag: S2_M1_W_D5_W1_W2_W3_W4_W5_W6_W7
+Dataset: OVERALL
+Selected depth source: D5
+Fixed depth: 5
+Widths: ['W1', 'W2', 'W3', 'W4', 'W5', 'W6', 'W7']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Dynamic balance q: 4575
+Rows per pair/class: 9150
+Model files: not saved.
+Confusion matrices: validation only; saved for every run.
+Primary-metric width leader: W5
+Leader filters: 64|64|128|128|256
+Mean validation Soft MAE: 0.976633353 m
+Soft MAE SD across folds: 0.058737394 m
+Mean within-fold seed SD: 0.009572994 m

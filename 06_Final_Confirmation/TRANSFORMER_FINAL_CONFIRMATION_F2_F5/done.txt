@@ -1,0 +1,19 @@
+COMPLETED
+ENVIRONMENT=KAGGLE
+SELECTED_MODEL=CNN_TRANSFORMER
+EVALUATION_PHASE=FINAL_CONFIRMATION_F2_F5
+CONFIG_ID=TRANSFORMER_FINAL
+RUNS=6
+AUTOMATIC_RESUME=True
+TRAIN_BATCH_SIZE=512
+PRED_BATCH_SIZE=1024
+WINDOW_LENGTH=20
+BALANCE_Q=4575
+BALANCE_POLICY=fixed_w20_q4575
+FINAL_CONFUSION_DIR=/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5/FINAL_CONFUSION_MATRICES
+FINAL_DETAILED_DIR=/kaggle/working/TRANSFORMER_FINAL_CONFIRMATION_F2_F5/FINAL_DETAILED_REPORTS
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+CONFIRMATION SUMMARY BY VALIDATION SOFT MAE:
+        config_id configuration_value  soft_mean  soft_sd_runs  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  argmax_sd_runs  argmax_sd_folds  argmax_seed_sd_mean  acc_mean  acc_sd_runs  acc_sd_folds  acc_seed_sd_mean  a05_mean  a05_sd_runs  a05_sd_folds  a05_seed_sd_mean  a10_mean  a10_sd_runs  a10_sd_folds  a10_seed_sd_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+TRANSFORMER_FINAL         FINAL_FIXED   0.919753      0.015245       0.016344           0.009156          0.93131        0.908196     0.985591        0.019697         0.019358             0.013732  0.554347     0.034181      0.042936          0.008698  0.670011     0.013947      0.014978          0.008548  0.730884     0.010109      0.011821          0.004734         0.968883         5.0             12.0  111121

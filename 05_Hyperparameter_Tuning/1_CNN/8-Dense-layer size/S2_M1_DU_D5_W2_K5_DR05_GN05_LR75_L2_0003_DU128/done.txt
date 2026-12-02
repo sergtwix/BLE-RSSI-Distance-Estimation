@@ -1,0 +1,25 @@
+VARIANT B Stage 2 M1_CNN Dense-size tuning completed successfully.
+Timestamp: 2026-09-27T17:34:36.609962
+Protocol: VARIANT_B_STAGE2_M1_DENSE_D5_W2_K5_DR05_GN05_LR75_L2_0003_V1
+Output tag: S2_M1_DU_D5_W2_K5_DR05_GN05_LR75_L2_0003_DU128
+Dataset: OVERALL
+Fixed depth: 5
+Fixed filters: [64, 64, 64, 64, 64]
+Fixed kernel size: 5
+Fixed head dropout: 0.5
+Fixed Gaussian noise: 0.05
+Selected learning-rate source: LR75
+Fixed learning rate: 0.00075
+Fixed L2 source: L2_0003_BASELINE
+Fixed L2 regularisation: 0.0003
+Dense configs: ['DU128']
+Tuning folds: [1, 3, 4]
+Seeds: [42, 43, 44]
+TEST: not used.
+Model files: not saved.
+Confusion matrices: validation only; saved for every run.
+Primary-metric Dense leader: DU128
+Leader Dense units: 128
+Mean validation Soft MAE: 0.966439396 m
+Soft MAE SD across folds: 0.026968492 m
+Mean within-fold seed SD: 0.022019450 m

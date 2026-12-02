@@ -1,0 +1,12 @@
+COMPLETED
+ENVIRONMENT=KAGGLE
+SELECTED_MODEL=CNN_TRANSFORMER
+TUNING_PARAMETER=TRANSFORMER_DROPOUT
+CONFIG_IDS_TO_RUN=['TR_DR0p00']
+RUNS=9
+AUTOMATIC_RESUME=True
+RECOVER_COMPLETED_LEGACY_RUNS_FROM_RUNS_CSV=True
+
+RANKING BY VALIDATION SOFT MAE:
+ rank config_id candidate_value  soft_mean  soft_sd_folds  soft_seed_sd_mean  soft_worst_fold  soft_best_fold  argmax_mean  acc_mean  a05_mean  a10_mean  worst_pair_mean  epoch_mean  epochs_ran_mean  params
+    1 TR_DR0p00             0.0    0.89945       0.073287           0.012023         0.983897        0.852482     0.936967  0.573417  0.685217  0.740972          0.97818    5.333333        12.333333  111121

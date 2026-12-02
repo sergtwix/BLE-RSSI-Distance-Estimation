@@ -1,0 +1,126 @@
+{
+  "protocol_id": "VARIANT_B_STAGE2_M1_HEAD_DROPOUT_D5_W2_K5_V1",
+  "stage": "S2",
+  "model": "M1_CNN",
+  "tuning_stage": "HEAD_DROPOUT",
+  "base_output_tag": "S2_M1_DR_D5_W2_K5",
+  "output_tag": "S2_M1_DR_D5_W2_K5_DR04_BASELINE",
+  "dropout_ids_to_run": [
+    "DR04_BASELINE"
+  ],
+  "selected_depth_source": "D5",
+  "fixed_depth": 5,
+  "selected_width_source": "W2",
+  "fixed_filters": [
+    64,
+    64,
+    64,
+    64,
+    64
+  ],
+  "selected_kernel_source": "K5",
+  "fixed_kernel_size": 5,
+  "dataset_configuration": "OVERALL",
+  "data_file": "/kaggle/input/datasets/valentynapolumyarok/17-classes-plan-b/REZULT/20/data_neiron_20.csv",
+  "environment": "KAGGLE",
+  "window": 20,
+  "num_classes": 17,
+  "distance_step_m": 0.5,
+  "expected_pairs": [
+    "20-21",
+    "20-24",
+    "20-26",
+    "21-22",
+    "21-25",
+    "22-24",
+    "22-26",
+    "24-25",
+    "24-26",
+    "25-26"
+  ],
+  "expected_scenarios": [
+    0,
+    1,
+    2
+  ],
+  "run_seeds": [
+    42,
+    43,
+    44
+  ],
+  "balance_seed": 20260922,
+  "q_nonzero": 4575,
+  "min_zero": 14518,
+  "q_zero": 7259,
+  "q_final": 4575,
+  "rows_per_pair_class": 9150,
+  "tuning_folds": [
+    {
+      "fold_id": 1,
+      "role": "TUNE",
+      "val_pairs": [
+        "20-21",
+        "22-24"
+      ]
+    },
+    {
+      "fold_id": 3,
+      "role": "TUNE",
+      "val_pairs": [
+        "20-26",
+        "24-25"
+      ]
+    },
+    {
+      "fold_id": 4,
+      "role": "TUNE",
+      "val_pairs": [
+        "21-22",
+        "25-26"
+      ]
+    }
+  ],
+  "dropout_configs": [
+    {
+      "config_id": "DR02",
+      "description": "HEAD_DROPOUT_0.20",
+      "head_dropout": 0.2
+    },
+    {
+      "config_id": "DR03",
+      "description": "HEAD_DROPOUT_0.30",
+      "head_dropout": 0.3
+    },
+    {
+      "config_id": "DR04_BASELINE",
+      "description": "HEAD_DROPOUT_0.40_BASELINE",
+      "head_dropout": 0.4
+    },
+    {
+      "config_id": "DR05",
+      "description": "HEAD_DROPOUT_0.50",
+      "head_dropout": 0.5
+    }
+  ],
+  "dropout_ids": [
+    "DR04_BASELINE"
+  ],
+  "epochs": 50,
+  "batch_size": 512,
+  "learning_rate": 0.0001,
+  "label_smoothing": 0.05,
+  "dense_units": 64,
+  "regularization": 0.0003,
+  "gaussian_noise": 0.05,
+  "early_stop_monitor": "val_soft_mae_m",
+  "early_stop_patience": 7,
+  "reduce_lr_monitor": "val_soft_mae_m",
+  "reduce_lr_patience": 4,
+  "use_class_weights": false,
+  "save_model_files": false,
+  "primary_metric": "mean validation Soft MAE [m] across tuning folds",
+  "secondary_metric": "mean validation Argmax MAE [m]",
+  "tie_support": "worst-fold validation Soft MAE [m]",
+  "stability_support": "Soft-MAE SD across folds and mean within-fold seed SD",
+  "run_timestamp": "2026-09-26_17-10-12"
+}
